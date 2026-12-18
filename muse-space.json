@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "行业工作台合集",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": [
+    "财务",
+    "货运",
+    "就医"
+  ],
+  "summary": "财务、货运、校园、就医一本手册管好",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "财务手动记账、货运司机日报、校园设施时刻、就医记录医疗手册。",
+  "entry": "client/dist/index.html",
+  "name": "行业工作台合集",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "industry-workbench"
+}
